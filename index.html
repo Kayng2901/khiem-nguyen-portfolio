@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khiem Nguyen - Data Scientist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" class="nav-logo-link">Portfolio</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About Me</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resume" class="nav-link">Resume</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hello, I'm <span class="hero-name">Khiem Nguyen</span></h1>
+                <p class="hero-subtitle">
+                    Data Scientist & BI Analyst specializing in solving puzzles and telling stories behind the numbers
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary hero-btn">View My Projects</a>
+                    <a href="#contact" class="btn btn-secondary hero-btn">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="my_pic2.jpg" alt="Khiem Nguyen - Data Scientist" />
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">About Me</h1>
+                <p class="section-subtitle">Who I am. What I have done. Where I have been.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="story-section">
+                        <h2 class="story-title">My Story</h2>
+                        <p class="story-text">
+                            I'm a Data Scientist with a Economics degree from Rhodes College. My interest in data science originated after taking my first Statistics class in sophomore year, during which I realized what wonders we can do if we learn how to correctly interact with numbers.
+                        </p>
+                        <p class="story-text">
+                            Since then, I've honed my skills both in working with the numbers as well as understanding the narrative behind them. I strongly believe with such a combination, we can solve even the most complex business problem.
+                        </p>
+                    </div>
+
+                    <div class="hobbies-section">
+                        <h2 class="hobbies-title">When I'm Not Coding</h2>
+                        <div class="hobbies-list">
+                            <div class="hobby-item">
+                                <i class="fas fa-map hobby-icon"></i>
+                                <div class="hobby-content">
+                                    <strong>Cartography:</strong> I enjoy crafting custom places and regions. My favorite map making tools are Dungeon Alchemist and Inkarnate.
+                                </div>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-mountain hobby-icon"></i>
+                                <div class="hobby-content">
+                                    <strong>Hiking:</strong> My goal is to visit every national park in the US. Parks covered so far: 2 / 63.
+                                </div>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-book hobby-icon"></i>
+                                <div class="hobby-content">
+                                    <strong>Reading:</strong> Sci-fi and fantasy are my comfort genres. Favorite series: Ken Liu's The Dandelion Dynasty Trilogy, Brandon Sanderson's The Stormlight Archive, and Ursula Le Guin's Earthsea Series.
+                                </div>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-gamepad hobby-icon"></i>
+                                <div class="hobby-content">
+                                    <strong>Gaming:</strong> I enjoy boardgames the most (Root, Scythe are among my favorites). Besides that, I also dabble in card games (Magic The Gathering, Gwent) as well as RPGs (The Witcher 3, Cyberpunk 2077).
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-sidebar">
+                    <div class="profile-image">
+                        <img src="my_pic.jpg" alt="Khiem Nguyen" />
+                    </div>
+
+                    <div class="quick-facts">
+                        <h3 class="facts-title">Quick Facts</h3>
+                        <div class="fact-item">
+                            <strong>Education:</strong> B.A in Economics, Rhodes College
+                        </div>
+                        <div class="fact-item">
+                            <strong>Location:</strong> Bellevue, WA
+                        </div>
+                        <div class="fact-item">
+                            <strong>Experience:</strong> 3+ years in Data Analytics
+                        </div>
+                        <div class="fact-item">
+                            <strong>Languages:</strong> English, Vietnamese, Python
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">My Projects</h1>
+                <p class="section-subtitle">Showcasing projects and technical expertise</p>
+            </div>
+
+            <!-- Technical Skills -->
+            <div class="technical-skills">
+                <h2 class="skills-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Programming Languages</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Data Analysis & Visualization</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Power BI</span>
+                            <span class="skill-tag">Tableau</span>
+                            <span class="skill-tag">Excel</span>
+                            <span class="skill-tag">NumPy</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">Matplotlib</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Cloud & Database Technologies</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">GCP</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Databricks</span>
+                            <span class="skill-tag">Spark</span>
+                            <span class="skill-tag">dbt</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Machine Learning & AI</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">PyTorch</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">PySpark</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Tools & Platforms</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Metabase</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Salesforce</span>
+                            <span class="skill-tag">DBeaver</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Projects -->
+            <div class="featured-projects">
+                <h2 class="projects-title">Featured Projects</h2>
+                
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">Sales Data Analysis</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/Kayng2901/Pandas-Sales-Data-Analysis" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Kayng2901/Pandas-Sales-Data-Analysis" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Analyzed 12 months of sales data using Python and Pandas, with Matplotlib visualizations. Identified peak sales periods, top-performing cities, and optimal advertising windows to drive business insights.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">Data Analysis</span>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Sales Analysis Dashboard" />
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Google Store App Analysis" />
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">Google Play Store Analytics</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/Kayng2901/PySpark-Google-Store-Project" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Kayng2901/PySpark-Google-Store-Project" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Processed 10,847+ Google Play Store apps using PySpark on Databricks. Generated insights on top installations, highest-rated paid/free apps, and app performance metrics through SQL analysis.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PySpark</span>
+                            <span class="tech-tag">Databricks</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Data Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">E-commerce Data Pipeline</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/Kayng2901/jaffleshop-dbt" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Kayng2901/jaffleshop-dbt" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Built an end-to-end ELT pipeline using Snowflake and dbt. Loaded AWS data, created dimensional models, implemented data testing, and developed key business KPIs with clear data lineage tracking.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Snowflake</span>
+                            <span class="tech-tag">dbt</span>
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Data Engineering</span>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Data Engineering Pipeline" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">My Resume</h1>
+                <p class="section-subtitle">Download or view my complete professional background</p>
+            </div>
+
+            <div class="resume-content">
+                <div class="resume-header">
+                    <div class="resume-info">
+                        <h2 class="resume-name">Khiem Nguyen - Data Scientist</h2>
+                    </div>
+                    <div class="resume-actions">
+                        <button class="btn btn-primary" onclick="downloadResume()">
+                            <i class="fas fa-download"></i> Download PDF
+                        </button>
+                        <button class="btn btn-secondary" onclick="viewFullscreen()">
+                            <i class="fas fa-expand"></i> View Fullscreen
+                        </button>
+                    </div>
+                </div>
+
+                <div class="resume-preview">
+                    <div class="resume-pdf-container">
+                        <embed src="Kim_Nguyen_CV.pdf" type="application/pdf" class="resume-pdf-embed" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-header">
+                <h1 class="contact-title">Let's Connect</h1>
+                <p class="contact-subtitle">Interested in my skills? Let us discuss how I can contribute to your organization.</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="contact-info-title">Get In Touch</h2>
+                    <p class="contact-description">
+                        I'm always open to discussing new opportunities, interesting projects, or just having a chat about new industry technologies. Feel free to reach out!
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon email-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <a href="mailto:nguyengiakhiem2901@gmail.com">nguyengiakhiem2901@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon linkedin-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>LinkedIn</h3>
+                                <a href="https://www.linkedin.com/in/kim-khiem-nguyen-a3368b184/" target="_blank">linkedin.com/in/kim-khiem-nguyen</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon github-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>GitHub</h3>
+                                <a href="https://github.com/Kayng2901" target="_blank">github.com/Kayng2901</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon phone-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Phone</h3>
+                                <a href="tel:+19015183354">(901) 518-3354</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2 class="form-title">Send a Message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Tell me what's on your mind..." rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
